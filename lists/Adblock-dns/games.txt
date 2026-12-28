@@ -5954,8 +5954,8 @@
 ||playsite247.com^
 ||playsmash.com^
 ||playspace.com^
-||playstation.com^
-||playstation.net^
+#||playstation.com^
+#||playstation.net^
 ||playsupermario.com^
 ||playsupermario.net^
 ||playtalent.com^
