@@ -643,6 +643,7 @@
 ||axeuk.com^
 ||axifer.com^
 ||azeroth.fr^
+||azgames.io^
 ||azhry.sk^
 ||azuregaming.net^
 ||azurel2.com^
