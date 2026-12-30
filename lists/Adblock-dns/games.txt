@@ -1239,7 +1239,7 @@
 ||comicbook.com^
 ||commandandconquer.com^
 ||commins.ca^
-||commonsensemedia.org^
+#||commonsensemedia.org^
 ||communautes-jeux.fr.st^
 ||community.scoreloop.com^
 ||communjeu.com^
