@@ -8102,6 +8102,7 @@
 ||zanorg.com^
 ||zapak.com^
 ||zaparcade.com^
+||zapgames.io^
 ||zapjuegos.com^
 ||zaraz.com^
 ||zayplay.com^
